@@ -1,0 +1,85 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+       background-color:  rgb(14, 9, 56);
+}
+
+
+nav{
+    
+   background-color:  rgb(21, 19, 71);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+   
+   
+} 
+nav a{
+    color: blanchedalmond;
+}
+ a.thre{
+    color: orangered;
+}
+nav button.blo{
+    background-color: blue;
+    border: 2px black;
+    border-radius: 5px;
+width: 70px;
+height: 30px;
+}
+nav button.bi{
+    width: 70px;
+height: 30px;
+background-color: rgb(21, 19, 71) ;
+color: aliceblue;
+}
+
+.hero{
+  font-style: unset;
+font-size: small;
+    text-align:center;
+    margin-top:80px;
+color: aliceblue;
+}
+
+.hero h1{
+   
+    font-size:60px;
+    margin-bottom:20px;
+        color: rgb(152, 94, 206);
+}
+
+.title{
+    text-align:center;
+    color: aliceblue;
+}
+
+.roadmap{
+    margin:50px auto;
+    width:80%;
+}
+.grid{
+    margin-top: 40px;
+    color: aliceblue;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+.card{
+    background:  rgb(25, 17, 95);
+    border:1px solid  rgb(27, 16, 128);
+    padding:20px;
+    border-radius:10px;
+    cursor:pointer;
+    /* transition:0.3s; */
+}
+.card:hover{
+    background:  rgb(14, 9, 56);
+}
+
+
+    
